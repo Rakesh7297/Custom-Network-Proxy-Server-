@@ -1,0 +1,17 @@
+# Executables
+*.exe
+*.out
+*.obj
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Build folder
+output/
+
+# Temporary files
+*.o
+*.tmp
