@@ -334,7 +334,7 @@ This project helped develop practical understanding of:
 
 # 👨‍💻 Author
 
-**Choudhary Ji**
+**Rakesh Kumar Dhakharwal**
 
 Electronics & Communication Engineering
 Malaviya National Institute of Technology Jaipur
